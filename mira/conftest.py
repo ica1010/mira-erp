@@ -1,7 +1,7 @@
 import pytest
 
-from mira.users.models import User
-from mira.users.tests.factories import UserFactory
+from modules.authentification.models import User
+from modules.authentification.tests.factories import UserFactory
 
 
 @pytest.fixture(autouse=True)
